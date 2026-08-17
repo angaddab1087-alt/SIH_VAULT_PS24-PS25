@@ -21,9 +21,3 @@ Built entirely client-side with zero backend dependencies, this vault offers a p
 - **Styling:** Tailwind CSS
 - **Animations:** Framer Motion (for spring mechanics & `layoutId` transitions)
 - **Typography:** Space Grotesk (Headings) & Inter (Body) via Google Fonts
-
-## 🚀 Quick Start
-
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/yourusername/sih-vault.git](https://github.com/yourusername/sih-vault.git)
