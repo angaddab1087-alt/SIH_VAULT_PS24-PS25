@@ -1,0 +1,6 @@
+{
+  "name": "SIH Vault",
+  "description": "The unified digital asset & Smart India Hackathon problem statements repository with Google Sheets, Forms, and Gmail integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
