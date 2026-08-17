@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🏆 SIH Vault
 
-# Run and deploy your AI Studio app
+A modern, high-performance single-page application showcasing the Top 20 winning problem statements from the Smart India Hackathon (2024 & 2025). 
 
-This contains everything you need to run your app locally.
+Built entirely client-side with zero backend dependencies, this vault offers a premium browsing experience featuring glassmorphism design, physics-based animations, and seamless external integrations.
 
-View your app in AI Studio: https://ai.studio/apps/d01056de-8432-4bb2-801f-5d0a9e54da96
+## ✨ Features
 
-## Run Locally
+- **Segmented Browsing:** Quickly toggle between 2024 and 2025 problem statements.
+- **Responsive Glassmorphism Grid:** A 1-to-5 column adaptive grid using modern dark-theme aesthetics (`#0A0A0F`), ambient background glows, and subtle border hover effects.
+- **Fluid Modal Transitions:** Powered by Framer Motion, cards expand into fully scrollable modals with smooth, spring-based animations and shrink back to their exact grid position when closed.
+- **Smart Internal Scrolling:** Modal descriptions are deeply scrollable without locking the main page background, converting to a near-fullscreen sheet on mobile devices.
+- **One-Click Logging:** Direct integration with Google Forms via a dynamic "Log this pick →" button, supporting URL query parameters to pre-fill the Problem Statement ID.
 
-**Prerequisites:**  Node.js
+## 🛠 Tech Stack
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **Framework:** React (or Next.js)
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion (for spring mechanics & `layoutId` transitions)
+- **Typography:** Space Grotesk (Headings) & Inter (Body) via Google Fonts
